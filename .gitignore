@@ -1,0 +1,51 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+venv.bak/
+env.bak/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+
+# Downloaded datasets (MNIST, Fashion-MNIST, CIFAR-10)
+data/
+*.tar.gz
+*.zip
+
+# Model weights, checkpoints & Hugging Face cache
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.h5
+.cache/
+huggingface/
+
+# Training logs & runs
+runs/
+wandb/
+*.log
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

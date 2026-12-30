@@ -1,0 +1,22 @@
+# Βασικές εξαρτήσεις (01–26)
+numpy
+torch
+torchvision
+matplotlib
+
+# Δεδομένα πινάκων & μετρικές (13_Mini_GANomaly, 14_Mini_CTGAN)
+pandas
+scikit-learn
+
+# Προεκπαιδευμένο Latent Diffusion / Text-to-Image (21_Text_to_Image_SD_Turbo)
+diffusers
+transformers
+accelerate
+
+# Προαιρετικό: ζωντανή ανανέωση γραφημάτων σε Jupyter/Colab (16, 26)
+# (Υπάρχει fallback σε try/except ImportError για εκτέλεση σε απλό τερματικό.)
+# ipython
+
+# Σημείωση για NVIDIA GPU (CUDA):
+# Αν θέλεις υποστήριξη CUDA αντί για CPU, εγκατέστησε τα torch/torchvision
+# με τον επίσημο οδηγό: https://pytorch.org/get-started/locally/
